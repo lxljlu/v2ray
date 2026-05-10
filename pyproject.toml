@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "asset-analyzer"
+version = "0.1.0"
+description = "A small CSV-based portfolio asset analysis tool."
+requires-python = ">=3.10"
+
+[project.scripts]
+asset-analyzer = "asset_analyzer.cli:main"
