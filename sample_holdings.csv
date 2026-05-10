@@ -1,0 +1,4 @@
+symbol,quantity,price,cost_basis,asset_class,currency
+AAPL,10,190.25,150,Stock,USD
+BND,40,72.50,75,Bond,USD
+GLD,5,220,180,Commodity,USD
